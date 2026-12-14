@@ -1,0 +1,35 @@
+﻿<Page x:Class="GruzTaxi.DispatcherPages.DriversPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="DriversPage"
+      Background="White">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Grid.Row="0" Text="Справочник водителей" FontSize="26" FontWeight="SemiBold" Margin="0,0,0,20"/>
+        <Border Grid.Row="1" BorderBrush="#DDDDDD" BorderThickness="1" CornerRadius="8" Padding="18" Margin="0,0,0,16" Background="White">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="ФИО:" Foreground="#555" FontSize="14" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                <TextBox x:Name="TxtName" Width="150" Height="38" VerticalContentAlignment="Center"/>
+
+                <TextBlock Text="Телефон:" Foreground="#555" FontSize="14" VerticalAlignment="Center" Margin="12,0,8,0"/>
+                <TextBox x:Name="TxtPhone" Width="120" Height="38" VerticalContentAlignment="Center"/>
+
+                <TextBlock Text="Права:" Foreground="#555" FontSize="14" VerticalAlignment="Center" Margin="12,0,8,0"/>
+                <TextBox x:Name="TxtPrava" Width="100" Height="38" VerticalContentAlignment="Center"/>
+
+                <TextBlock Text="Паспорт:" Foreground="#555" FontSize="14" VerticalAlignment="Center" Margin="12,0,8,0"/>
+                <TextBox x:Name="TxtPasport" Width="120" Height="38" VerticalContentAlignment="Center"/>
+
+                <TextBlock Text="Стаж (лет):" Foreground="#555" FontSize="14" VerticalAlignment="Center" Margin="12,0,8,0"/>
+                <TextBox x:Name="TxtStaj" Width="60" Height="38" VerticalContentAlignment="Center"/>
+
+                <Button Content="Добавить" Height="38" Margin="12,0,0,0" Click="Add_Click"/>
+            </StackPanel>
+        </Border>
+        <DataGrid x:Name="GridDrivers" Grid.Row="2" AutoGenerateColumns="True" IsReadOnly="True"/>
+    </Grid>
+</Page>

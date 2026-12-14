@@ -1,0 +1,14 @@
+﻿<Page x:Class="GruzTaxi.DispatcherPages.TariffsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="TariffsPage"
+      Background="White">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Grid.Row="0" Text="Тарифы" FontSize="26" FontWeight="SemiBold" Margin="0,0,0,20"/>
+        <DataGrid x:Name="GridTariffs" Grid.Row="1" AutoGenerateColumns="True" IsReadOnly="True"/>
+    </Grid>
+</Page>

@@ -1,0 +1,12 @@
+﻿<Page x:Class="GruzTaxi.CustomerPages.WelcomePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="WelcomePage"
+      Background="White">
+    <Grid Margin="20">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Text="Добро пожаловать!" FontSize="32" FontWeight="Bold" Foreground="#1B2A41" HorizontalAlignment="Center"/>
+            <TextBlock Text="Выберите раздел в меню слева, чтобы создать заявку или посмотреть историю" FontSize="18" Foreground="Gray" Margin="0,10,0,0" HorizontalAlignment="Center"/>
+        </StackPanel>
+    </Grid>
+</Page>
