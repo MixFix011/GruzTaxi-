@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GruzTaxi.Tests/GruzTaxi.Tests.csproj" Id="ad737905-78f3-414e-8476-0238eb65d9a9" />
+  <Project Path="GruzTaxi/GruzTaxi.csproj" Id="6ad3fbea-1538-4a8c-8a8b-bd55e13b6a73" />
+</Solution>
